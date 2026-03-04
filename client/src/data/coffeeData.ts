@@ -51,7 +51,8 @@ export const coffeeBeans: CoffeeBean[] = [
     story: 'Aus dem Geburtsland des Kaffees – wilde Kaffeewälder, in denen die Bohnen unter Schatten von Bananenstauden reifen.',
     intensity: 4,
     caffeineLevel: 'medium',
-    priceRange: 'specialty'
+    priceRange: 'specialty',
+    affiliateUrl: 'https://www.amazon.de/dp/B009RNV0JG/?tag=repairhub02-21'
   },
   {
     id: 'colombian-supremo',
@@ -72,7 +73,8 @@ export const coffeeBeans: CoffeeBean[] = [
     story: 'Von den steilen Hängen der Anden, wo Kleinbauern seit Generationen erstklassigen Kaffee anbauen.',
     intensity: 5,
     caffeineLevel: 'medium',
-    priceRange: 'mid'
+    priceRange: 'mid',
+    affiliateUrl: 'https://www.amazon.de/dp/B09YLYBL84/?tag=repairhub02-21'
   },
   {
     id: 'kenyan-aa',
@@ -93,7 +95,8 @@ export const coffeeBeans: CoffeeBean[] = [
     story: 'Die vulkanischen Böden Kenias verleihen diesem Kaffee seine einzigartige Säure und Komplexität.',
     intensity: 6,
     caffeineLevel: 'high',
-    priceRange: 'premium'
+    priceRange: 'premium',
+    affiliateUrl: 'https://www.amazon.de/dp/B003UAFL56/?tag=repairhub02-21'
   },
   {
     id: 'brazilian-santos',
@@ -114,7 +117,8 @@ export const coffeeBeans: CoffeeBean[] = [
     story: 'Aus den endlosen Kaffeeplantagen Brasiliens, dem größten Kaffeeproduzenten der Welt.',
     intensity: 6,
     caffeineLevel: 'medium',
-    priceRange: 'budget'
+    priceRange: 'budget',
+    affiliateUrl: 'https://www.amazon.de/dp/B009RNVHSK/?tag=repairhub02-21'
   },
   {
     id: 'sumatra-mandheling',
@@ -135,7 +139,8 @@ export const coffeeBeans: CoffeeBean[] = [
     story: 'Die einzigartige Wet-Hulling Methode verleiht diesem Kaffee seinen unverwechselbaren erdigen Geschmack.',
     intensity: 8,
     caffeineLevel: 'high',
-    priceRange: 'mid'
+    priceRange: 'mid',
+    affiliateUrl: 'https://www.amazon.de/dp/B009RNVCVM/?tag=repairhub02-21'
   },
   {
     id: 'guatemala-antigua',
@@ -156,7 +161,8 @@ export const coffeeBeans: CoffeeBean[] = [
     story: 'Angebaut zwischen drei Vulkanen, deren mineralreiche Böden diesem Kaffee seine besondere Tiefe verleihen.',
     intensity: 7,
     caffeineLevel: 'medium',
-    priceRange: 'mid'
+    priceRange: 'mid',
+    affiliateUrl: 'https://www.amazon.de/dp/B00XP6K6E6/?tag=repairhub02-21'
   },
   {
     id: 'costa-rica-tarrazu',
@@ -177,7 +183,8 @@ export const coffeeBeans: CoffeeBean[] = [
     story: 'Aus den Hochlagen Costa Ricas, wo nachhaltige Anbaumethoden und perfektes Klima zusammentreffen.',
     intensity: 4,
     caffeineLevel: 'medium',
-    priceRange: 'specialty'
+    priceRange: 'specialty',
+    affiliateUrl: 'https://www.amazon.de/dp/B003WOOKS4/?tag=repairhub02-21'
   },
   {
     id: 'italian-espresso-blend',
@@ -198,7 +205,8 @@ export const coffeeBeans: CoffeeBean[] = [
     story: 'Eine traditionelle Mischung, wie sie in den Bars von Mailand und Rom serviert wird.',
     intensity: 9,
     caffeineLevel: 'high',
-    priceRange: 'mid'
+    priceRange: 'mid',
+    affiliateUrl: 'https://www.amazon.de/dp/B0BJXR666C/?tag=repairhub02-21'
   },
   {
     id: 'jamaican-blue-mountain',
@@ -219,7 +227,8 @@ export const coffeeBeans: CoffeeBean[] = [
     story: 'Gewachsen in den nebelverhangenen Blue Mountains, streng kontrolliert und weltweit begehrt.',
     intensity: 4,
     caffeineLevel: 'low',
-    priceRange: 'premium'
+    priceRange: 'premium',
+    affiliateUrl: 'https://www.amazon.de/dp/B009M60C4W/?tag=repairhub02-21'
   },
   {
     id: 'vietnam-robusta',
@@ -240,7 +249,8 @@ export const coffeeBeans: CoffeeBean[] = [
     story: 'Traditionell mit süßer Kondensmilch als Cà phê sữa đá genossen.',
     intensity: 10,
     caffeineLevel: 'high',
-    priceRange: 'budget'
+    priceRange: 'budget',
+    affiliateUrl: 'https://www.amazon.de/dp/B09CMP1Y61/?tag=repairhub02-21'
   },
   {
     id: 'peru-organic',
@@ -261,7 +271,8 @@ export const coffeeBeans: CoffeeBean[] = [
     story: 'Von Kooperativen in den peruanischen Hochanden, die auf biologischen Anbau setzen.',
     intensity: 5,
     caffeineLevel: 'medium',
-    priceRange: 'mid'
+    priceRange: 'mid',
+    affiliateUrl: 'https://www.amazon.de/dp/B015EH24QG/?tag=repairhub02-21'
   },
   {
     id: 'geisha-panama',
@@ -282,7 +293,8 @@ export const coffeeBeans: CoffeeBean[] = [
     story: 'Eine legendäre Varietät, die bei Auktionen Rekordpreise erzielt.',
     intensity: 3,
     caffeineLevel: 'low',
-    priceRange: 'premium'
+    priceRange: 'premium',
+    affiliateUrl: 'https://www.amazon.de/dp/B09MFPXKDK/?tag=repairhub02-21'
   },
   {
     id: 'amazon-espresso-crema',
