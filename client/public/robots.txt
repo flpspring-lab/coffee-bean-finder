@@ -1,0 +1,11 @@
+# Robots.txt für Kaffeebohnen-Finder
+# https://www.kaffeebohnen-finder.de/
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.kaffeebohnen-finder.de/sitemap.xml
+
+# Crawl-delay für respektvolles Crawling
+Crawl-delay: 1

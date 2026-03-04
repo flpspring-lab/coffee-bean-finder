@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1769173195436,
+      "tag": "0000_steep_lake",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1769173260024,
+      "tag": "0001_serious_the_renegades",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1769234472836,
+      "tag": "0002_wild_red_wolf",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1769234588338,
+      "tag": "0003_omniscient_greymalkin",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1769274257049,
+      "tag": "0004_broken_vulture",
+      "breakpoints": true
+    }
+  ]
+}

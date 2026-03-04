@@ -1,0 +1,1 @@
+ALTER TABLE `coffee_reviews` MODIFY COLUMN `userId` int;

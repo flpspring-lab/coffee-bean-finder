@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Startseite - Höchste Priorität -->
+  <url>
+    <loc>https://www.kaffeebohnen-finder.de/</loc>
+    <lastmod>2026-01-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.kaffeebohnen-finder.de/images/hero-3d-coffee.png</image:loc>
+      <image:title>Kaffeebohnen Finder - Finde deine perfekten Bohnen</image:title>
+    </image:image>
+  </url>
+  
+  <!-- Blog Übersicht -->
+  <url>
+    <loc>https://www.kaffeebohnen-finder.de/blog</loc>
+    <lastmod>2026-01-26</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <!-- Blog-Artikel: Die 10 besten Kaffeebohnen für Vollautomaten 2026 -->
+  <url>
+    <loc>https://www.kaffeebohnen-finder.de/blog/die-10-besten-kaffeebohnen-vollautomaten-2026</loc>
+    <lastmod>2026-01-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.kaffeebohnen-finder.de/images/hero-morning-coffee.webp</image:loc>
+      <image:title>Beste Kaffeebohnen für Vollautomaten 2026 - Test und Vergleich</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog-Artikel: Arabica vs Robusta -->
+  <url>
+    <loc>https://www.kaffeebohnen-finder.de/blog/arabica-vs-robusta-unterschied</loc>
+    <lastmod>2026-01-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.kaffeebohnen-finder.de/images/flavor-earthy.webp</image:loc>
+      <image:title>Arabica vs Robusta - Der große Vergleich der Kaffeebohnen</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog-Artikel: Kaffeebohnen Guide für Einsteiger -->
+  <url>
+    <loc>https://www.kaffeebohnen-finder.de/blog/kaffeebohnen-guide-einsteiger</loc>
+    <lastmod>2026-01-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.kaffeebohnen-finder.de/images/brewing-methods.webp</image:loc>
+      <image:title>Kaffeebohnen Guide für Einsteiger - Alles was du wissen musst</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog-Artikel: Beste Kaffeebohnen für Siebträger 2026 -->
+  <url>
+    <loc>https://www.kaffeebohnen-finder.de/blog/beste-kaffeebohnen-siebtraeger-2026</loc>
+    <lastmod>2026-01-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.kaffeebohnen-finder.de/images/coffee-result.webp</image:loc>
+      <image:title>Beste Kaffeebohnen für Siebträger 2026 - Espresso Empfehlungen</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog-Artikel: Kaffeebohnen für Cappuccino und Latte -->
+  <url>
+    <loc>https://www.kaffeebohnen-finder.de/blog/kaffeebohnen-fuer-cappuccino-latte</loc>
+    <lastmod>2026-01-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.kaffeebohnen-finder.de/images/flavor-fruity.webp</image:loc>
+      <image:title>Beste Kaffeebohnen für Cappuccino und Latte Macchiato</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog-Artikel: Sage Barista Express Test 2026 -->
+  <url>
+    <loc>https://www.kaffeebohnen-finder.de/blog/sage-barista-express-test-2026</loc>
+    <lastmod>2026-01-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.kaffeebohnen-finder.de/images/sage-barista-express-main.webp</image:loc>
+      <image:title>Sage Barista Express Test 2026 - Siebträger Erfahrungsbericht</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog-Artikel: DeLonghi Milchaufschäumer Reparatur (Wartung & Reparatur) -->
+  <url>
+    <loc>https://www.kaffeebohnen-finder.de/blog/delonghi-milchaufschaumer-funktioniert-nicht-5-losungen</loc>
+    <lastmod>2026-01-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.kaffeebohnen-finder.de/images/hero-morning-coffee.webp</image:loc>
+      <image:title>DeLonghi Milchaufschäumer funktioniert nicht - 5 Lösungen</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog-Artikel: Beste Kaffeebohnen für Vollautomaten Ratgeber -->
+  <url>
+    <loc>https://www.kaffeebohnen-finder.de/blog/beste-kaffeebohnen-vollautomat-2026</loc>
+    <lastmod>2026-02-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.kaffeebohnen-finder.de/images/coffee-result.webp</image:loc>
+      <image:title>Beste Kaffeebohnen für Vollautomaten 2026 - Ratgeber und Empfehlungen</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog-Artikel: Kaffeebohnen Testsieger 2026 -->
+  <url>
+    <loc>https://www.kaffeebohnen-finder.de/blog/kaffeebohnen-testsieger-2026</loc>
+    <lastmod>2026-02-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.kaffeebohnen-finder.de/images/brewing-methods.webp</image:loc>
+      <image:title>Kaffeebohnen Testsieger 2026 - Die besten Bohnen im großen Vergleich</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog-Artikel: Arabica oder Robusta Kaffeebohnen -->
+  <url>
+    <loc>https://www.kaffeebohnen-finder.de/blog/arabica-robusta-kaffeebohnen</loc>
+    <lastmod>2026-02-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.kaffeebohnen-finder.de/images/flavor-earthy.webp</image:loc>
+      <image:title>Arabica vs Robusta Unterschied - Welche Kaffeebohnen sind besser?</image:title>
+    </image:image>
+  </url>
+
+</urlset>
