@@ -8,6 +8,7 @@ import { motion } from 'framer-motion';
 import { Link, useParams, useLocation } from 'wouter';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
+import { AffiliateCard } from '@/components/AffiliateCard';
 import { getBlogPostBySlug, getAllBlogPosts, PRODUCT_IMAGES, PRODUCT_NAMES } from '@/data/blogData';
 import { Calendar, Clock, ArrowLeft, Coffee, Home, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -152,40 +153,56 @@ export default function BlogPost() {
     return embedMatch ? embedMatch[1] : null;
   };
 
-  // Finde Produktbild basierend auf Affiliate-URL
-  const getProductImageFromUrl = (url: string): { image: string; name: string } | null => {
-    const urlMap: Record<string, string> = {
-      'https://amzn.to/4q1fGBX': 'lavazzaQualitaOro',
-      'https://amzn.to/49TCKfU': 'segafredoIntermezzo',
-      'https://amzn.to/4r1D97c': 'melittaLaCrema',
-      'https://amzn.to/4pXqRvK': 'lavazzaCremaAroma',
-      'https://amzn.to/4jWjpQ4': 'schwiizer',
-      'https://amzn.to/3LXgcD4': 'gimokaClassico',
-      'https://amzn.to/4pW2uyi': 'amazonEspresso',
-      'https://amzn.to/4qyBVjR': 'melittaBarista',
-      'https://amzn.to/3O20eZ2': 'jacobsCremaIntense',
-      'https://amzn.to/49VTaVq': 'lavazzaQualitaRossa',
-      'https://amzn.to/4qAmXK6': 'espressoGorilla',
-      'https://amzn.to/4reulLs': 'mariaSole',
-      'https://amzn.to/4jSY5uC': 'melittaSpeciale',
-      'https://amzn.to/4r9qKOA': 'melittaDecaf',
-      'https://amzn.to/4pXqFg0': 'melittaBio',
-      'https://amzn.to/4r9LFkm': 'melittaIntenso',
-      'https://amzn.to/4pYrK74': 'lavazzaCremaGusto',
-      'https://amzn.to/3M6aajH': 'lavazzaPerfectSymphony',
-      'https://amzn.to/4r3EQRm': 'lavazzaCaffeCrema',
-      'https://amzn.to/3O45ueE': 'incaptoKolumbien',
-      'https://amzn.to/3NBaU0K': 'deltaCafesGold',
-      'https://amzn.to/49VFtFZ': 'gorillaImpianto',
-      'https://amzn.to/461JGXj': 'amazonHouseBlend',
-      'https://amzn.to/4t3bSTN': 'bonka',
-    };
-    const key = urlMap[url];
-    if (!key) return null;
-    const image = PRODUCT_IMAGES[key];
-    const name = PRODUCT_NAMES[key];
-    return image && name ? { image, name } : null;
+  // URL → Produkt-Key Mapping
+  const URL_TO_KEY: Record<string, string> = {
+    'https://amzn.to/4q1fGBX': 'lavazzaQualitaOro',
+    'https://amzn.to/49TCKfU': 'segafredoIntermezzo',
+    'https://amzn.to/4r1D97c': 'melittaLaCrema',
+    'https://amzn.to/4pXqRvK': 'lavazzaCremaAroma',
+    'https://amzn.to/4jWjpQ4': 'schwiizer',
+    'https://amzn.to/3LXgcD4': 'gimokaClassico',
+    'https://amzn.to/4pW2uyi': 'amazonEspresso',
+    'https://amzn.to/4qyBVjR': 'melittaBarista',
+    'https://amzn.to/3O20eZ2': 'jacobsCremaIntense',
+    'https://amzn.to/49VTaVq': 'lavazzaQualitaRossa',
+    'https://amzn.to/4qAmXK6': 'espressoGorilla',
+    'https://amzn.to/4reulLs': 'mariaSole',
+    'https://amzn.to/4jSY5uC': 'melittaSpeciale',
+    'https://amzn.to/4r9qKOA': 'melittaDecaf',
+    'https://amzn.to/4pXqFg0': 'melittaBio',
+    'https://amzn.to/4r9LFkm': 'melittaIntenso',
+    'https://amzn.to/4pYrK74': 'lavazzaCremaGusto',
+    'https://amzn.to/3M6aajH': 'lavazzaPerfectSymphony',
+    'https://amzn.to/4r3EQRm': 'lavazzaCaffeCrema',
+    'https://amzn.to/3O45ueE': 'incaptoKolumbien',
+    'https://amzn.to/3NBaU0K': 'deltaCafesGold',
+    'https://amzn.to/49VFtFZ': 'gorillaImpianto',
+    'https://amzn.to/461JGXj': 'amazonHouseBlend',
+    'https://amzn.to/4t3bSTN': 'bonka',
+    'https://amzn.to/49DAZor': 'sageBaristaExpress',
   };
+
+  // Gibt Produktname und optionales Bild für eine Affiliate-URL zurück
+  const getProductInfo = (url: string, linkText?: string): { name: string; image?: string } => {
+    const key = URL_TO_KEY[url];
+    if (key) {
+      const image = PRODUCT_IMAGES[key];
+      const name = PRODUCT_NAMES[key];
+      if (name) return { name, image };
+    }
+    // Fallback: Produktname aus Link-Text extrahieren
+    const cleaned = (linkText || '')
+      .replace(/ auf Amazon ansehen\s*→?/gi, '')
+      .replace(/ bei Amazon kaufen\s*→?/gi, '')
+      .replace(/ auf Amazon\s*→?/gi, '')
+      .replace(/\s*→\s*$/g, '')
+      .replace(/^Jetzt (bei Amazon kaufen|kaufen)$/i, '')
+      .trim();
+    return { name: cleaned || 'Kaffeebohnen bei Amazon' };
+  };
+
+  const isAffiliateUrl = (url: string) =>
+    url.includes('amazon.de') || url.includes('amzn.to');
 
   // Pre-process content: extract special blocks (YouTube, affiliate cards)
   // Returns array of segments: { type: 'markdown' | 'youtube' | 'affiliate', content: string }
@@ -208,7 +225,7 @@ export default function BlogPost() {
         segments.push({ type: 'youtube', content: ytMatch[1] });
         continue;
       }
-      // Affiliate card (👉 [text](url))
+      // 👉 Affiliate card
       if (line.startsWith('👉')) {
         const linkMatch = line.match(/\[([^\]]+)\]\(([^)]+)\)/);
         if (linkMatch) {
@@ -216,6 +233,13 @@ export default function BlogPost() {
           segments.push({ type: 'affiliate', content: linkMatch[1], url: linkMatch[2] });
           continue;
         }
+      }
+      // Standalone affiliate link: ganze Zeile ist [Text](amazon-url)
+      const standaloneMatch = line.match(/^\[([^\]]+)\]\((https?:\/\/(?:www\.amazon\.de|amzn\.to)[^)]+)\)$/);
+      if (standaloneMatch) {
+        flushMarkdown();
+        segments.push({ type: 'affiliate', content: standaloneMatch[1], url: standaloneMatch[2] });
+        continue;
       }
       markdownBuffer.push(line);
     }
@@ -281,11 +305,12 @@ export default function BlogPost() {
     a: ({ href, children }: any) => {
       const isExternal = href?.startsWith('http');
       if (isExternal) {
+        const isAffiliate = isAffiliateUrl(href);
         return (
           <a
             href={href}
             target="_blank"
-            rel="noopener noreferrer"
+            rel={isAffiliate ? 'noopener noreferrer sponsored' : 'noopener noreferrer'}
             className="text-amber-600 hover:text-amber-700 underline font-medium"
           >
             {children}
@@ -424,43 +449,14 @@ export default function BlogPost() {
               );
             }
             if (segment.type === 'affiliate') {
-              const productInfo = getProductImageFromUrl(segment.url || '');
-              if (productInfo) {
-                return (
-                  <div key={idx} className="my-6 sm:my-8">
-                    <a
-                      href={segment.url}
-                      target="_blank"
-                      rel="noopener noreferrer sponsored"
-                      className="flex items-center gap-4 bg-gradient-to-r from-amber-50 to-orange-50 border-2 border-amber-200 hover:border-amber-400 p-4 rounded-xl shadow-md hover:shadow-lg transition-all group"
-                    >
-                      <div className="w-16 h-16 sm:w-20 sm:h-20 flex-shrink-0 bg-white rounded-lg overflow-hidden shadow-sm">
-                        <img src={productInfo.image} alt={productInfo.name} className="w-full h-full object-contain" />
-                      </div>
-                      <div className="flex-1 min-w-0">
-                        <p className="text-sm text-gray-500 mb-1">Unsere Empfehlung</p>
-                        <p className="font-semibold text-gray-900 group-hover:text-amber-700 transition-colors truncate">{productInfo.name}</p>
-                      </div>
-                      <div className="flex-shrink-0">
-                        <span className="inline-flex items-center gap-2 bg-amber-500 group-hover:bg-amber-600 text-white font-semibold px-4 py-2 rounded-lg shadow transition-all">
-                          Bei Amazon →
-                        </span>
-                      </div>
-                    </a>
-                  </div>
-                );
-              }
+              const { name, image } = getProductInfo(segment.url || '', segment.content);
               return (
-                <div key={idx} className="my-6 sm:my-8">
-                  <a
-                    href={segment.url}
-                    target="_blank"
-                    rel="noopener noreferrer sponsored"
-                    className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-white font-semibold px-6 py-3 rounded-lg shadow-lg transition-all"
-                  >
-                    👉 {segment.content}
-                  </a>
-                </div>
+                <AffiliateCard
+                  key={idx}
+                  href={segment.url || '#'}
+                  productName={name}
+                  productImage={image}
+                />
               );
             }
             return (
