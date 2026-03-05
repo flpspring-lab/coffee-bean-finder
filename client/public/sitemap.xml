@@ -143,7 +143,67 @@
   </url>
 
 
-  <!-- Blog-Artikel: French Press Kaffee Zubereitung & beste Bohnen -->
+  <!-- Blog-Artikel: Kaffee mahlen Anleitung -->
+  <url>
+    <loc>https://www.kaffeebohnen-finder.de/blog/kaffee-mahlen-anleitung</loc>
+    <lastmod>2026-03-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.kaffeebohnen-finder.de/images/kaffee-mahlen.jpg</image:loc>
+      <image:title>Kaffee mahlen: Mahlgrad, Muehlen und die haeufigsten Fehler</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog-Artikel: Espresso Bohnen Guide -->
+  <url>
+    <loc>https://www.kaffeebohnen-finder.de/blog/espresso-bohnen-guide</loc>
+    <lastmod>2026-03-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.kaffeebohnen-finder.de/images/espresso-bohnen.jpg</image:loc>
+      <image:title>Espresso Bohnen 2026: Die besten Kaffeebohnen fuer perfekten Espresso</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog-Artikel: Bio Kaffeebohnen Empfehlungen -->
+  <url>
+    <loc>https://www.kaffeebohnen-finder.de/blog/bio-kaffeebohnen-empfehlungen</loc>
+    <lastmod>2026-03-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.kaffeebohnen-finder.de/images/bio-kaffeebohnen.jpg</image:loc>
+      <image:title>Bio Kaffeebohnen 2026: Die besten zertifizierten Bohnen im Test</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog-Artikel: Kaffee Roestung erklaert -->
+  <url>
+    <loc>https://www.kaffeebohnen-finder.de/blog/kaffee-roestung-erklaert</loc>
+    <lastmod>2026-03-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.kaffeebohnen-finder.de/images/kaffee-roestung.jpg</image:loc>
+      <image:title>Kaffee Roestung erklaert: Hell, mittel, dunkel - der Unterschied</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog-Artikel: Kaffeebohnen richtig lagern -->
+  <url>
+    <loc>https://www.kaffeebohnen-finder.de/blog/kaffeebohnen-richtig-lagern</loc>
+    <lastmod>2026-03-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.kaffeebohnen-finder.de/images/kaffeebohnen-lagerung.jpg</image:loc>
+      <image:title>Kaffeebohnen richtig lagern: So bleibt dein Kaffee laenger frisch</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog-Artikel: French Press Kaffee Zubereitung und beste Bohnen -->
   <url>
     <loc>https://www.kaffeebohnen-finder.de/blog/french-press-kaffee-zubereitung-bohnen</loc>
     <lastmod>2026-03-04</lastmod>
