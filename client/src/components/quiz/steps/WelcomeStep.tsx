@@ -10,7 +10,7 @@ import { useEffect, useState } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { Link } from 'wouter';
 import { Button } from '@/components/ui/button';
-import { Coffee, ArrowRight, BookOpen, Bean, Cpu, Wrench } from 'lucide-react';
+import { Coffee, ArrowRight, BookOpen, Bean, Cpu, Wrench, Github } from 'lucide-react';
 
 interface WelcomeStepProps {
   onStart: () => void;
@@ -276,6 +276,16 @@ export function WelcomeStep({ onStart }: WelcomeStepProps) {
               Wartung & Reparatur
             </Button>
           </Link>
+          <a href="https://github.com/flpspring-lab/coffee-bean-finder" target="_blank" rel="noopener noreferrer">
+            <Button 
+              variant="ghost" 
+              size="sm" 
+              className="bg-white/10 backdrop-blur-sm text-white hover:bg-white/20 hover:text-white rounded-full border border-white/20"
+            >
+              <Github className="w-4 h-4 mr-2" />
+              GitHub
+            </Button>
+          </a>
         </motion.div>
 
         {/* Scroll Indicator */}
